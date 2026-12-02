@@ -51,6 +51,18 @@
 <div class="wrap">
 <p>Every shipped version, newest first. <code>tools/build-zip.ps1</code> refuses to build a version that is not listed here, for the same reason it bumps the version on every build: a release nobody can identify is a release nobody can support.</p>
 <p>The Chrome Web Store has no &quot;what's new&quot; field, so this file is the record. It is rendered onto the landing page by the nightly site build and linked from the extension's own popup.</p>
+<h2 id="v6.18.0">6.18.0</h2>
+<p><strong>Insurance Lots — Car Auction History. The AI features are gone.</strong> Not out yet: Chrome installs it by itself once it has passed the Chrome Web Store's review.</p>
+<ul>
+  <li><strong>No AI, no API key.</strong> The AI damage inspection, the AI &quot;Compare photos: then vs now&quot; analysis and &quot;Read VIN from label photo&quot; are removed, and with them the provider, model and API key settings and &quot;Test API Key&quot;. The auction history, lot intel, market facts, the insurer filter and the VIN lookup links work as before and never needed a key.</li>
+  <li><strong>Saved keys are deleted.</strong> Updating to 6.18 removes any Claude or Gemini key an earlier version stored, the provider and model choices, and the saved AI results. Nothing about them is sent anywhere.</li>
+  <li><strong>VIN lookup has its own section</strong> in the panel, where the AI inspection was, and it no longer disappears after &quot;Check again&quot;.</li>
+  <li><strong>Then vs now photos, without AI.</strong> When the car sold before on Copart, the Auction history section shows the earlier listing's photos beside today's, up to four pairs at matching angles. Click a photo to open it full size.</li>
+  <li><strong>Works on IAAI vehicle pages too.</strong> Turn it on from the extension's popup; Chrome asks once for access to iaai.com.</li>
+  <li><strong>Fixed:</strong> the second auction archive (dreambid.pl) could not be reached and was skipped on every lot.</li>
+  <li><strong>New name:</strong> &quot;Insurance Lots — Car Auction History&quot;.</li>
+  <li>The extension no longer asks Chrome for access to api.anthropic.com and generativelanguage.googleapis.com, nor for the unused &quot;activeTab&quot; permission.</li>
+</ul>
 <h2 id="v6.17.8">6.17.8</h2>
 <p><strong>The auction history no longer reports a missing or late answer as a fact.</strong> Not out yet: Chrome installs it by itself once it has passed the Chrome Web Store's review.</p>
 <ul>
