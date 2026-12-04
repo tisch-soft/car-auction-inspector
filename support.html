@@ -56,19 +56,19 @@
 <p class="lede">Most questions are answered below. For anything else, write to <a href="mailto:hello@insurancelots.com">hello@insurancelots.com</a> — we read every message.</p>
 
 <h2 id="no-panel">The panel doesn’t appear</h2>
-<p>It opens on Copart lot pages — addresses containing <code>copart.com/lot/</code>. Reload the tab after installing or updating the extension, and check at <code>chrome://extensions</code> that it is switched on. If Copart changes its pages the extension reports the failure anonymously so we can fix it; tell us the lot number and we will look straight away.</p>
+<p>It opens on Copart lot pages — addresses containing <code>copart.com/lot/</code> — and, once you turn IAAI on in the extension’s popup, on IAAI vehicle pages (<code>iaai.com/VehicleDetail/</code>). Reload the tab after installing or updating the extension, and check at <code>chrome://extensions</code> that it is switched on. If Copart changes its pages the extension reports the failure anonymously so we can fix it; tell us the lot number and we will look straight away.</p>
 
 <h2 id="not-found">“Not found in the auction archives”</h2>
-<p>The auction history comes from two public archives, bid.cars and dreambid.pl, and neither lists every Copart lot. “Not found” means neither has a page for this one — not that the car was never sold before. We never show a green light for it.</p>
+<p>The auction history comes from two public archives, bid.cars and dreambid.pl, and neither lists every Copart or IAAI lot. “Not found” means neither has a page for this one — not that the car was never sold before. We never show a green light for it.</p>
 
 <h2 id="final-bids">Where do the final bids come from?</h2>
 <p>From the archives. Copart removes the final bid when it puts an unsold car back on the calendar, so the archive is the only place it survives. When no archive has a run yet, we show the last bid we saw before that sale as “at least” — the final bid can only have been higher.</p>
 
 <h2 id="key">Do I need an API key?</h2>
-<p>No, for the auction history, the lot details, the market numbers and the insurer filter — they are free and need nothing. Yes, only for AI photo inspection: your own Claude or Gemini key, pasted into the extension’s popup. You pay the provider directly, about a cent or two per inspection, and the key never leaves your browser.</p>
+<p>No. Everything the extension does is free and needs no key and no account. The AI photo inspection that once needed your own Claude or Gemini key was removed in version 6.18, and updating deleted any key an earlier version had saved.</p>
 
 <h2 id="privacy">What do you collect?</h2>
-<p>Your key, your photos and the lots you look at never reach us. The extension counts which buttons are pressed, with no identifier attached, sends anonymous error reports, and — only if you say yes — anonymous usage data. The full <a href="https://docs.google.com/document/d/e/2PACX-1vR6emclEJjhMJovHALnHaehhdwcLiCGwcHcnVYVbeCjXduGMQgqX8s60ir5fiRPmG5AJkP2xzmpT-m_/pub" rel="noopener">privacy policy</a> lists every request it makes.</p>
+<p>The lots you look at never reach us. The extension counts which buttons are pressed, with no identifier attached, sends anonymous error reports, and — only if you say yes — anonymous usage data. The full <a href="https://docs.google.com/document/d/e/2PACX-1vR6emclEJjhMJovHALnHaehhdwcLiCGwcHcnVYVbeCjXduGMQgqX8s60ir5fiRPmG5AJkP2xzmpT-m_/pub" rel="noopener">privacy policy</a> lists every request it makes.</p>
 
 <h2 id="bug">Reporting a problem</h2>
 <p>Write to <a href="mailto:hello@insurancelots.com">hello@insurancelots.com</a> with the lot number, what you expected and what you saw — a screenshot helps most. The extension’s version is listed under its name at <code>chrome://extensions</code>.</p>
