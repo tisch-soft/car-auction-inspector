@@ -51,6 +51,11 @@
 <div class="wrap">
 <p>Every shipped version, newest first. <code>tools/build-zip.ps1</code> refuses to build a version that is not listed here, for the same reason it bumps the version on every build: a release nobody can identify is a release nobody can support.</p>
 <p>The Chrome Web Store has no &quot;what's new&quot; field, so this file is the record. It is rendered onto the landing page by the nightly site build and linked from the extension's own popup.</p>
+<h2 id="v6.18.4">6.18.4</h2>
+<p><strong>The auction history reads dreambid.pl again when bid.cars is blocked.</strong> Released 8 December 2026. Chrome installs it by itself within a day or so.</p>
+<ul>
+  <li><strong>dreambid.pl changed its lot pages</strong> and the panel could no longer read them, so every dreambid.pl answer failed as &quot;page structure changed&quot;. When bid.cars also showed its bot check, the panel said &quot;Not checked&quot; on cars that had in fact run before. It reads the new pages again, on Copart and IAAI alike (for example IAAI 46042473, which ran unsold on 24 November and 3 December).</li>
+</ul>
 <h2 id="v6.18.3">6.18.3</h2>
 <p><strong>Insurance Lots — Car Auction History. The AI features are gone.</strong> Released 4 December 2026. Chrome installs it by itself within a day or so.</p>
 <ul>
